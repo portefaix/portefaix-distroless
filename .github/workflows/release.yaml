@@ -126,7 +126,7 @@ jobs:
 
     - name: Publish image
       id: apko
-      uses: chainguard-images/actions/apko-publish@8e701b320e7efcb120a1115de26e9fe833f86390 # v1.0.38
+      uses: chainguard-images/actions/apko-publish@39d5c9517c8cc21573588efebf53b7eafb459171 # v1.0.42
       with:
         config: ${{ inputs.config-dir }}/${{ inputs.target }}.yaml
         tag: ${{ steps.vars.outputs.image }}
