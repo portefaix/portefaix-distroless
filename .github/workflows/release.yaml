@@ -115,7 +115,7 @@ jobs:
 
     - if: steps.check-melange.outputs.exists == 'true'
       name: Run Melange
-      uses: chainguard-dev/actions/melange-build@8f31e9482b447ff2c69eca944a09b4b31a4a85d0 # v1.7.2
+      uses: chainguard-dev/actions/melange-build@6c11b2df20bd863e112f1e122e2b2e07248e8464 # v1.8.6
       with:
         config: ${{ inputs.config-dir }}/melange.yaml
         archs: ${{ inputs.archs }}
